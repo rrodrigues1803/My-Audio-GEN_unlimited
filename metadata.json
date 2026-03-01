@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Speech Studio",
+  "description": "A professional Text-to-Speech studio powered by Gemini 2.5 Flash, featuring multiple voice options and real-time audio visualization.",
+  "requestFramePermissions": []
+}
